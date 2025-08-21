@@ -1,0 +1,25 @@
+body{
+  margin:0
+}
+.container{
+  height: 100vh;
+}
+.button{
+  border: none;
+  background-color: aqua;
+  color: rgb(67, 67, 67);
+  font-size: 25px;
+  font-family: Verdana, Geneva;
+  padding:10px;
+  border-radius: 10px;
+  box-shadow: 5px 5px 5px hsla(0, 0%, 0%, 0.511);
+  margin: 10px;
+}
+.button:hover{
+  background-color: hsl(180, 100%, 80%);
+  cursor: pointer;
+}
+.darkmode{
+  background-color: hsla(0, 0%, 0%, 0.827);
+  height: 100vh;
+}
